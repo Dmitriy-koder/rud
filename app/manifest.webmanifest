@@ -1,0 +1,19 @@
+{
+  "name": "Lava Tuner — Ella",
+  "short_name": "Lava Tuner",
+  "description": "Живой гитарный тюнер с кубиком Эллой: говорит «подтяни», «ослабь» или «отлично, в самый раз». Стиль лава-лампы, RU/EN. A living lava-lamp guitar tuner with Ella the cube.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0518",
+  "theme_color": "#140823",
+  "lang": "ru",
+  "categories": ["music", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
